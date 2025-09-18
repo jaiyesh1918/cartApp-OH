@@ -1,0 +1,16 @@
+.button{
+    background-image: linear-gradient(to left,yellow,black);
+    color: white;
+    width: 160px;
+    
+}
+.div{
+    text-align: center;
+    font-size: 50px;
+    border: 2px solid rgb(151, 147, 147);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    padding: 20px;
+}
+.h2{
+    color: blueviolet;
+}
